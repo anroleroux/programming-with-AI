@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freelancing App</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <h1>Customers</h1>
+  </header>
+
+  <main>
+    <section id="form-section">
+      <h2 id="form-title">New Customer</h2>
+      <form id="customer-form">
+        <input type="hidden" id="edit-id">
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="field">
+          <label for="company">Company</label>
+          <input type="text" id="company" placeholder="Optional">
+        </div>
+        <div class="actions">
+          <button type="submit" id="submit-btn">Create</button>
+          <button type="button" id="cancel-btn" hidden>Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="list-section">
+      <table id="customer-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Company</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="customer-list"></tbody>
+      </table>
+      <p id="empty-msg" hidden>No customers yet.</p>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
